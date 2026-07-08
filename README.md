@@ -1,4 +1,4 @@
-# Resolve — Multi-Agent AI Dispute Resolution (UPI)
+# Multi-Agent Dispute Resolution Sytem for Digital Payments (UPI)
 
 An end-to-end multi-agent dispute investigation + recommendation pipeline orchestrated with **LangGraph**.
 
@@ -44,9 +44,4 @@ Then POST:
 ```bash
 curl -X POST http://127.0.0.1:8000/resolve -H "Content-Type: application/json" -d "{\"complaint\":\"Duplicate debit of ₹1200 today\"}"
 ```
-
-## Notes
-
-- This project is **offline-first**: no external LLM key is required. “LLM” steps are implemented with deterministic heuristics so you can run end-to-end.
-- You can later swap the heuristic logic for a real LLM call (OpenAI/Azure/Bedrock/etc.) at the agent boundaries.
 
